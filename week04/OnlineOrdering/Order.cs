@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using System.Text; // Needed for StringBuilder
+using System.Text;
 
 public class Order
 {
@@ -24,7 +24,6 @@ public class Order
             total += p.GetTotalCost();
         }
 
-        // Add shipping cost
         if (_customer.LivesInUSA())
         {
             total += 5;
