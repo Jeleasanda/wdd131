@@ -7,22 +7,8 @@
     <meta name="author" content="Asanda Jele">
     <title>Project Humanity - The Threat</title>
     <link rel="stylesheet" href="project.css">
-    <script defer>
-        window.addEventListener('DOMContentLoaded', () => {
-            const btn = document.getElementById('revealBtn');
-            const hiddenText = document.getElementById('hiddenText');
-            
-            btn.addEventListener('click', () => {
-                if (hiddenText.style.display === 'none') {
-                    hiddenText.style.display = 'block';
-                    btn.textContent = 'Hide Warning';
-                } else {
-                    hiddenText.style.display = 'none';
-                    btn.textContent = 'Reveal Warning';
-                }
-            });
-        });
-    </script>
+    <!-- Linking the external JS file -->
+    <script src="project.js" defer></script>
 </head>
 <body>
     <header>
