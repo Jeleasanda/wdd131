@@ -7,6 +7,8 @@
     <meta name="author" content="Asanda Jele">
     <title>Project Humanity - The Solution</title>
     <link rel="stylesheet" href="project.css">
+    <!-- Linking the external JS file -->
+    <script src="project.js" defer></script>
 </head>
 <body>
     <header>
@@ -38,10 +40,8 @@
 
                 <div style="margin-bottom: 1.5rem;">
                     <label for="concern" style="display: block; font-weight: bold; margin-bottom: 5px;">What is your main concern?</label>
+                    <!-- The JS file will populate the options here -->
                     <select id="concern" name="concern" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
-                        <option value="ai">Unchecked Artificial Intelligence</option>
-                        <option value="environment">Environmental Destruction</option>
-                        <option value="privacy">Digital Privacy</option>
                     </select>
                 </div>
 
